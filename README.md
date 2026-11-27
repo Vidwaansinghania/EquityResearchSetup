@@ -27,8 +27,8 @@ vault-template/
 ├── CLAUDE.md                          root rules: who you are, research standards, stay-in-the-vault rule
 ├── _Changelog.md
 ├── Coverage.base                      live table of every call, read from each company's _Index
-├── .mcp.json                          edgar and yfinance servers (add your name and email)
-├── .claude/
+├── mcp.example.json                   edgar and yfinance servers; rename to .mcp.json
+├── claude/                            rename to .claude after you download
 │   ├── settings.json                  the human-voice hook
 │   ├── memory/MEMORY.md               empty memory index
 │   └── skills/company-brand/          SKILL.md and contrast_check.py
@@ -46,7 +46,7 @@ The human-voice skill itself is not copied here. Install it from [I-Hate-AI-Writ
 
 1. Install [Obsidian](https://obsidian.md), Claude Code (the Claude desktop app's Code tab is simplest), Python 3.11 or newer, and [uv](https://docs.astral.sh/uv/).
 2. Create two new, empty folders side by side: `ResearchVault` and `ResearchTools`. Claude Code can read, write and run commands in whatever folder it is opened in, so give it a folder of its own and never open it in your home folder or a drive root.
-3. Download this repo (Code → Download ZIP) and copy everything inside `vault-template/` into `ResearchVault`. On Windows, turn on hidden items in File Explorer and check that `.claude/` and `.mcp.json` came across.
+3. Download this repo (Code → Download ZIP) and copy everything inside `vault-template/` into `ResearchVault`. Then rename two things: the `claude` folder to `.claude`, and `mcp.example.json` to `.mcp.json`. Claude Code only looks for those names, with the leading dot. They ship without it so they upload and download cleanly. On Windows, File Explorer hides dot-names until you turn on View → Show → Hidden items.
 4. Install the human-voice skill: save [SKILL.md from I-Hate-AI-Writing](https://github.com/Vidwaansinghania/I-Hate-AI-Writing) as `ResearchVault/.claude/skills/human-voice/SKILL.md`.
 5. Edit `.mcp.json`: put your name and email in `EDGAR_IDENTITY`. SEC EDGAR refuses requests without them.
 6. Get a free Alpha Vantage key at [alphavantage.co](https://www.alphavantage.co/support/#api-key) and add the connector: in the Claude desktop app under Settings → Connectors, or on the command line with `claude mcp add --transport http alphavantage https://mcp.alphavantage.co/mcp`. You paste the key into Alpha Vantage's own page, so it never sits in a file.

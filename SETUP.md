@@ -33,7 +33,7 @@ Everything below assumes this layout. `<VAULT>` means `ResearchVault` and `<TOOL
 
 Do section 1 by hand (install the apps). Then pick a path.
 
-The fast path: open [EquityResearchSetup](https://github.com/Vidwaansinghania/EquityResearchSetup), click the green Code button, choose Download ZIP, and copy everything inside its `vault-template/` folder into your empty `ResearchVault` folder. Windows hides files that start with a dot, so check that `.claude/` and `.mcp.json` came across (in File Explorer, View → Show → Hidden items). Then open Claude Code in the vault and paste the block below; Claude will find the files already there and fill in the gaps.
+The fast path: open [EquityResearchSetup](https://github.com/Vidwaansinghania/EquityResearchSetup), click the green Code button, choose Download ZIP, and copy everything inside its `vault-template/` folder into your empty `ResearchVault` folder. Then rename the `claude` folder to `.claude` and `mcp.example.json` to `.mcp.json`; Claude Code only reads them under those dot names. Windows hides dot-names until you turn on View → Show → Hidden items in File Explorer. Then open Claude Code in the vault and paste the block below; Claude will find the files already there and fill in the gaps.
 
 The long path: open Claude Code in the empty vault, attach this guide, paste the block below, and Claude writes every file from the templates in this guide.
 
